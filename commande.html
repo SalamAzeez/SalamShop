@@ -1,0 +1,26 @@
+<!DOCTYPE html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="stylesheet" href="style.css"><title>Commander – SalamShop</title></head><body class="p3">
+<header><div class="wrap"><a class="logo" href="index.html">SalamShop</a><nav aria-label="Menu"><a href="index.html">Accueil</a><a href="services.html">Nos articles</a><a href="commande.html" aria-current="page">Commander</a></nav></div></header>
+<main>
+<div class="hero"><div class="wrap"><h1>Passer une commande</h1><p>Remplissez le formulaire : votre message de commande s'ouvre dans WhatsApp, prêt à envoyer.</p></div></div>
+<section><div class="wrap">
+<form id="f">
+<div class="dbl"><label>Nom complet<input name="nom" required autocomplete="name"></label>
+<label>Téléphone<input name="tel" type="tel" required autocomplete="tel" placeholder="07 00 00 00 00"></label></div>
+<label>E-mail<input name="mail" type="email" autocomplete="email"></label>
+<label>Article(s) souhaité(s)<textarea name="art" rows="3" required placeholder="Ex. : robe n°2, chemise n°4"></textarea></label>
+<div class="dbl"><label>Nombre d'articles<input name="nb" type="number" min="1" value="1" required></label>
+<label>Couleur (si plusieurs)<input name="coul" placeholder="Ex. : bleu, noir"></label></div>
+<div class="dbl"><label>Lieu de livraison<input name="lieu" required placeholder="Commune, quartier, repère"></label>
+<label>Date de livraison<input name="date" type="date" required></label></div>
+<label>Message (facultatif)<textarea name="msg" rows="2"></textarea></label>
+<button class="btn wa" type="submit">Commander sur WhatsApp</button>
+<button class="btn alt" type="button" id="mail">Envoyer par e-mail</button>
+</form></div></section>
+</main>
+<script>
+const f=document.getElementById('f');
+function texte(){const d=new FormData(f);return `Bonjour SalamShop, je souhaite commander.\nNom : ${d.get('nom')}\nTéléphone : ${d.get('tel')}\nE-mail : ${d.get('mail')||'-'}\nArticle(s) : ${d.get('art')}\nNombre d'articles : ${d.get('nb')}\nCouleur : ${d.get('coul')||'-'}\nLieu de livraison : ${d.get('lieu')}\nDate de livraison : ${d.get('date')}\nMessage : ${d.get('msg')||'-'}`}
+f.addEventListener('submit',e=>{e.preventDefault();window.open('https://wa.me/2250797080807?text='+encodeURIComponent(texte()),'_blank')});
+document.getElementById('mail').addEventListener('click',()=>{if(f.reportValidity())location.href='mailto:Aasalam2008@gmail.com?subject='+encodeURIComponent('Commande SalamShop')+'&body='+encodeURIComponent(texte())});
+</script>
+<footer><div class="wrap"><p><strong>SalamShop</strong> · Tél / WhatsApp : <a href="tel:+2250797080807">07 97 08 08 07</a> · <a href="mailto:Aasalam2008@gmail.com">Aasalam2008@gmail.com</a></p></div></footer><a class="btn wa flottant" href="https://wa.me/2250797080807?text=Bonjour%20SalamShop%2C%20je%20souhaite%20commander" target="_blank" rel="noopener">Commander sur WhatsApp</a></body></html>
