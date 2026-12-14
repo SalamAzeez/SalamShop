@@ -47,3 +47,14 @@ input,select,textarea{font:inherit;padding:10px 12px;border:2px solid #9bb7e6;bo
 footer{background:var(--main);color:#fff;padding:28px 0;text-align:center}
 .flottant{position:fixed;right:16px;bottom:16px;z-index:6;box-shadow:0 4px 14px rgba(0,0,0,.3)}
 @media (prefers-reduced-motion:no-preference){.hero h1{animation:ap .7s ease-out}@keyframes ap{from{opacity:0;transform:translateY(14px)}}}
+/* Améliorations v2 */
+.onglets{display:flex;gap:8px;flex-wrap:wrap;margin:20px 0 8px}
+.onglets button{font:600 1rem inherit;font-family:inherit;padding:10px 22px;border-radius:99px;border:2px solid var(--main);background:#fff;color:var(--main);cursor:pointer}
+.onglets button[aria-pressed="true"]{background:var(--main);color:#fff}
+.cat{margin-top:36px}
+.cat h3{font-size:1.6rem;border-bottom:4px solid var(--accent);display:inline-block;padding-bottom:4px;margin-bottom:16px}
+.carte-art{background:#fff;border-radius:12px;box-shadow:0 2px 10px rgba(43,23,69,.12);overflow:hidden;display:flex;flex-direction:column}
+.carte-art .cadre{border:0;border-bottom:2px dashed var(--main);border-radius:0}
+.carte-art .prix{border:0;min-height:0;padding:10px 8px 4px}
+.carte-art .btn{margin:6px 10px 12px;padding:9px 10px;text-align:center;font-size:.92rem}
+.carte-art:hover{transform:translateY(-3px);transition:transform .2s}

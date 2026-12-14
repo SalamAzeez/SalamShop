@@ -1,26 +1,32 @@
-<!DOCTYPE html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="stylesheet" href="style.css"><title>Nos articles – SalamShop</title></head><body class="p2">
-<header><div class="wrap"><a class="logo" href="index.html">SalamShop</a><nav aria-label="Menu"><a href="index.html">Accueil</a><a href="services.html" aria-current="page">Nos articles</a><a href="commande.html">Commander</a></nav></div></header>
-<main>
+<!DOCTYPE html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="stylesheet" href="style.css"><title>Nos articles – SalamShop</title></head><body class="p2"><header><div class="wrap"><a class="logo" href="index.html">SalamShop</a><nav aria-label="Menu"><a href="index.html">Accueil</a><a href="services.html" aria-current="page">Nos articles</a><a href="commande.html">Commander</a></nav></div></header><main>
 <div class="hero"><div class="wrap"><h1>Nos articles et nos engagements</h1><p>Des vêtements choisis avec soin pour homme et femme, à des prix clairs en FCFA.</p></div></div>
 <section><div class="wrap"><h2>Pourquoi choisir SalamShop</h2><div class="cols">
 <div class="bloc"><h3>Qualité choisie</h3><p>Chaque article est vérifié avant d'être proposé.</p></div>
 <div class="bloc"><h3>Prix clairs</h3><p>Le prix est affiché sous chaque photo, sans surprise.</p></div>
-<div class="bloc"><h3>Commande simple</h3><p>Vous commandez par WhatsApp ou avec le formulaire.</p></div>
+<div class="bloc"><h3>Commande simple</h3><p>Un bouton WhatsApp sous chaque article.</p></div>
 <div class="bloc"><h3>Livraison ou magasin</h3><p>Recevez chez vous ou passez en boutique.</p></div></div></div></section>
 <section class="bande"><div class="wrap"><h2>Nos articles</h2>
-<p>Remplacez chaque cadre par une photo : ajoutez article1.jpg à article5.jpg dans le dossier images. Écrivez le prix dans la case en dessous.</p>
+<div class="onglets" role="group" aria-label="Catégories"><button type="button" data-f="tous" aria-pressed="true">Tous</button><button type="button" data-f="femme" aria-pressed="false">Femme</button><button type="button" data-f="homme" aria-pressed="false">Homme</button></div>
+<div class="cat" id="femme"><h3>Femme</h3>
 <div class="grille">
-<figure style="margin:0"><div class="cadre">Photo 1<img src="images/article1.jpg" alt="Article 1" onerror="this.remove()"></div><div class="prix">5000 FCFA</div></figure>
-<figure style="margin:0"><div class="cadre">Photo 2<img src="images/article2.jpg" alt="Article 2" onerror="this.remove()"></div><div class="prix">15000 FCFA</div></figure>
-<figure style="margin:0"><div class="cadre">Photo 3<img src="images/article3.jpg" alt="Article 3" onerror="this.remove()"></div><div class="prix">3500 FCFA</div></figure>
-<figure style="margin:0"><div class="cadre">Photo 4<img src="images/article4.jpg" alt="Article 4" onerror="this.remove()"></div><div class="prix">7000 FCFA</div></figure>
-<figure style="margin:0"><div class="cadre">Photo 5<img src="images/article5.jpg" alt="Article 5" onerror="this.remove()"></div><div class="prix">10000 FCFA</div></figure>
-</div>
-<h2 style="margin-top:40px">Espace libre : photos et prix</h2>
-<div class="cadre large">Grande photo ou nouveautés<img src="images/nouveautes.jpg" alt="Nouveautés" onerror="this.remove()"></div>
-<table><thead><tr><th>Article</th><th>Taille / couleur</th><th>Prix (FCFA)</th></tr></thead><tbody>
-<tr><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td></tr>
-</tbody></table>
+<figure class="carte-art" style="margin:0"><div class="cadre">Photo 1<img src="images/femme1.jpg" alt="Femme 1" onerror="this.remove()"></div><div class="prix">… FCFA</div><a class="btn wa" href="https://wa.me/2250797080807?text=Bonjour%20SalamShop%2C%20je%20souhaite%20commander%20l%27article%20Femme%201" target="_blank" rel="noopener">Commander</a></figure>
+<figure class="carte-art" style="margin:0"><div class="cadre">Photo 2<img src="images/femme2.jpg" alt="Femme 2" onerror="this.remove()"></div><div class="prix">… FCFA</div><a class="btn wa" href="https://wa.me/2250797080807?text=Bonjour%20SalamShop%2C%20je%20souhaite%20commander%20l%27article%20Femme%202" target="_blank" rel="noopener">Commander</a></figure>
+<figure class="carte-art" style="margin:0"><div class="cadre">Photo 3<img src="images/femme3.jpg" alt="Femme 3" onerror="this.remove()"></div><div class="prix">… FCFA</div><a class="btn wa" href="https://wa.me/2250797080807?text=Bonjour%20SalamShop%2C%20je%20souhaite%20commander%20l%27article%20Femme%203" target="_blank" rel="noopener">Commander</a></figure>
+<figure class="carte-art" style="margin:0"><div class="cadre">Photo 4<img src="images/femme4.jpg" alt="Femme 4" onerror="this.remove()"></div><div class="prix">… FCFA</div><a class="btn wa" href="https://wa.me/2250797080807?text=Bonjour%20SalamShop%2C%20je%20souhaite%20commander%20l%27article%20Femme%204" target="_blank" rel="noopener">Commander</a></figure>
+<figure class="carte-art" style="margin:0"><div class="cadre">Photo 5<img src="images/femme5.jpg" alt="Femme 5" onerror="this.remove()"></div><div class="prix">… FCFA</div><a class="btn wa" href="https://wa.me/2250797080807?text=Bonjour%20SalamShop%2C%20je%20souhaite%20commander%20l%27article%20Femme%205" target="_blank" rel="noopener">Commander</a></figure>
+<!-- Pour ajouter un article : copiez un bloc figure ci-dessus, collez-le ici et changez le numéro de la photo -->
+</div></div>
+<div class="cat" id="homme"><h3>Homme</h3>
+<div class="grille">
+<figure class="carte-art" style="margin:0"><div class="cadre">Photo 1<img src="images/homme1.jpg" alt="Homme 1" onerror="this.remove()"></div><div class="prix">… FCFA</div><a class="btn wa" href="https://wa.me/2250797080807?text=Bonjour%20SalamShop%2C%20je%20souhaite%20commander%20l%27article%20Homme%201" target="_blank" rel="noopener">Commander</a></figure>
+<figure class="carte-art" style="margin:0"><div class="cadre">Photo 2<img src="images/homme2.jpg" alt="Homme 2" onerror="this.remove()"></div><div class="prix">… FCFA</div><a class="btn wa" href="https://wa.me/2250797080807?text=Bonjour%20SalamShop%2C%20je%20souhaite%20commander%20l%27article%20Homme%202" target="_blank" rel="noopener">Commander</a></figure>
+<figure class="carte-art" style="margin:0"><div class="cadre">Photo 3<img src="images/homme3.jpg" alt="Homme 3" onerror="this.remove()"></div><div class="prix">… FCFA</div><a class="btn wa" href="https://wa.me/2250797080807?text=Bonjour%20SalamShop%2C%20je%20souhaite%20commander%20l%27article%20Homme%203" target="_blank" rel="noopener">Commander</a></figure>
+<figure class="carte-art" style="margin:0"><div class="cadre">Photo 4<img src="images/homme4.jpg" alt="Homme 4" onerror="this.remove()"></div><div class="prix">… FCFA</div><a class="btn wa" href="https://wa.me/2250797080807?text=Bonjour%20SalamShop%2C%20je%20souhaite%20commander%20l%27article%20Homme%204" target="_blank" rel="noopener">Commander</a></figure>
+<figure class="carte-art" style="margin:0"><div class="cadre">Photo 5<img src="images/homme5.jpg" alt="Homme 5" onerror="this.remove()"></div><div class="prix">… FCFA</div><a class="btn wa" href="https://wa.me/2250797080807?text=Bonjour%20SalamShop%2C%20je%20souhaite%20commander%20l%27article%20Homme%205" target="_blank" rel="noopener">Commander</a></figure>
+<!-- Pour ajouter un article : copiez un bloc figure ci-dessus, collez-le ici et changez le numéro de la photo -->
+</div></div>
 <p style="margin-top:24px"><a class="btn" href="commande.html">Passer une commande</a></p></div></section>
 </main>
-<footer><div class="wrap"><p><strong>SalamShop</strong> · Tél / WhatsApp : <a href="tel:+2250797080807">07 97 08 08 07</a> · <a href="mailto:Aasalam2008@gmail.com">Aasalam2008@gmail.com</a></p></div></footer><a class="btn wa flottant" href="https://wa.me/2250797080807?text=Bonjour%20SalamShop%2C%20je%20souhaite%20commander" target="_blank" rel="noopener">Commander sur WhatsApp</a></body></html>
+<script>
+document.querySelectorAll('.onglets button').forEach(b=>b.addEventListener('click',()=>{const f=b.dataset.f;document.querySelectorAll('.onglets button').forEach(x=>x.setAttribute('aria-pressed',x===b));document.querySelectorAll('.cat').forEach(c=>{c.hidden=!(f==='tous'||c.id===f)})}));
+</script><footer><div class="wrap"><p><strong>SalamShop</strong> · Tél / WhatsApp : <a href="tel:+2250797080807">07 97 08 08 07</a> · <a href="mailto:Aasalam2008@gmail.com">Aasalam2008@gmail.com</a></p></div></footer></body></html>
