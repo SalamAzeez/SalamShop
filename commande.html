@@ -1,14 +1,13 @@
-<!DOCTYPE html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="stylesheet" href="style.css"><title>Commander – SalamShop</title></head><body class="p3">
-<header><div class="wrap"><a class="logo" href="index.html">SalamShop</a><nav aria-label="Menu"><a href="index.html">Accueil</a><a href="services.html">Nos articles</a><a href="commande.html" aria-current="page">Commander</a></nav></div></header>
+<!DOCTYPE html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Commander – SalamShop</title><meta name="description" content="Passez votre commande SalamShop : indiquez vos articles, taille, couleur, lieu et date de livraison, puis envoyez-la sur WhatsApp ou par e-mail."><meta property="og:title" content="Commander – SalamShop"><meta property="og:description" content="Passez votre commande SalamShop : indiquez vos articles, taille, couleur, lieu et date de livraison, puis envoyez-la sur WhatsApp ou par e-mail."><link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>👗</text></svg>"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;0,800;1,800&amp;family=Poppins:wght@400;600&amp;display=swap" rel="stylesheet"><link rel="stylesheet" href="style.css"></head><body class="p3"><header><div class="wrap"><a class="logo" href="index.html"><span>Salam</span>Shop</a><nav aria-label="Menu"><a href="index.html">Accueil</a><a href="services.html">Nos articles</a><a href="commande.html" aria-current="page">Commander</a><a class="pan" href="services.html#panier">Panier (<span class="nb-panier">0</span>)</a></nav></div></header>
 <main>
-<div class="hero"><div class="wrap"><h1>Passer une commande</h1><p>Remplissez le formulaire : votre message de commande s'ouvre dans WhatsApp, prêt à envoyer.</p></div></div>
+<div class="hero"><div class="wrap"><h1>Passer une commande</h1><p>Remplissez le formulaire : votre message de commande s’ouvre dans WhatsApp, prêt à envoyer. Livraison dans tout Abidjan, exportation disponible, de 9h à 21h.</p></div></div>
 <section><div class="wrap">
 <form id="f">
 <div class="dbl"><label>Nom complet<input name="nom" required autocomplete="name"></label>
 <label>Téléphone<input name="tel" type="tel" required autocomplete="tel" placeholder="07 00 00 00 00"></label></div>
 <label>E-mail<input name="mail" type="email" autocomplete="email"></label>
-<label>Article(s) souhaité(s)<textarea name="art" rows="3" required placeholder="Ex. : robe n°2, chemise n°4"></textarea></label>
-<div class="dbl"><label>Nombre d'articles<input name="nb" type="number" min="1" value="1" required></label>
+<label>Article(s) souhaité(s)<textarea name="art" rows="4" required placeholder="Ex. : Femme 2, taille M, noire"></textarea></label>
+<div class="dbl"><label>Nombre d’articles<input name="nb" type="number" min="1" value="1" required></label>
 <label>Couleur (si plusieurs)<input name="coul" placeholder="Ex. : bleu, noir"></label></div>
 <div class="dbl"><label>Lieu de livraison<input name="lieu" required placeholder="Commune, quartier, repère"></label>
 <label>Date de livraison<input name="date" type="date" required></label></div>
@@ -22,5 +21,4 @@ const f=document.getElementById('f');
 function texte(){const d=new FormData(f);return `Bonjour SalamShop, je souhaite commander.\nNom : ${d.get('nom')}\nTéléphone : ${d.get('tel')}\nE-mail : ${d.get('mail')||'-'}\nArticle(s) : ${d.get('art')}\nNombre d'articles : ${d.get('nb')}\nCouleur : ${d.get('coul')||'-'}\nLieu de livraison : ${d.get('lieu')}\nDate de livraison : ${d.get('date')}\nMessage : ${d.get('msg')||'-'}`}
 f.addEventListener('submit',e=>{e.preventDefault();window.open('https://wa.me/2250797080807?text='+encodeURIComponent(texte()),'_blank')});
 document.getElementById('mail').addEventListener('click',()=>{if(f.reportValidity())location.href='mailto:Aasalam2008@gmail.com?subject='+encodeURIComponent('Commande SalamShop')+'&body='+encodeURIComponent(texte())});
-</script>
-<footer><div class="wrap"><p><strong>SalamShop</strong> · Tél / WhatsApp : <a href="tel:+2250797080807">07 97 08 08 07</a> · <a href="mailto:Aasalam2008@gmail.com">Aasalam2008@gmail.com</a></p></div></footer></body></html>
+</script><footer><div class="wrap"><a class="logo" href="index.html"><span>Salam</span>Shop</a><p>Mode homme &amp; femme · Abidjan · Exportation disponible</p><p>Ouvert de 9h à 21h</p><p>Tél / WhatsApp : <a href="tel:+2250797080807">07 97 08 08 07</a> · <a href="mailto:Aasalam2008@gmail.com">Aasalam2008@gmail.com</a></p></div></footer><script src="script.js"></script></body></html>
